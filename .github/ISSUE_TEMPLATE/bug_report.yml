@@ -1,0 +1,58 @@
+name: Bug report
+description: Report incorrect parsing, highlighting, packaging, or documentation behavior.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve SwiftFountain.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the incorrect behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: fountain
+    attributes:
+      label: Minimal Fountain input
+      description: Paste the smallest Fountain text that reproduces the issue.
+      render: fountain
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed parser output
+      description: Include line kinds, highlights, inline styles, or ranges if useful.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: SwiftFountain version or commit
+      placeholder: 0.1.0 or commit SHA
+    validations:
+      required: false
+  - type: input
+    id: swift
+    attributes:
+      label: Swift version
+      placeholder: Output of swift --version
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - macOS
+        - iOS
+        - tvOS
+        - watchOS
+        - Linux
+        - Other
+    validations:
+      required: false

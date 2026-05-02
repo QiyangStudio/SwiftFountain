@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Fountain syntax reference
+    url: https://fountain.io/syntax/
+    about: Use this to compare expected Fountain syntax behavior before filing parser issues.

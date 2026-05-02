@@ -1,118 +1,223 @@
-#if canImport(SwiftUI)
+#if canImport(SwiftUI) && compiler(>=6.2)
+    import SwiftFountain
     import SwiftUI
 
     private let defaultFountainDemoSource = """
-        Title: Last Light
-        Credit: Feature Screenplay
-        Author: SwiftFountain Demo Team
-        Source: Original Story
-        Draft date: February 19, 2026
+        Title:
+            _**BRICK & STEEL**_
+            _**FULL RETIRED**_
+        Credit: Written by
+        Author: Stu Maschwitz
+        Source: Story by KTM
+        Draft date: 1/27/2012
         Contact:
-           hello@example.com
-           +1 (555) 123-4567
+            Next Level Productions
+            1588 Mission Dr.
+            Solvang, CA 93463
 
-        # Act 1
-        = Dawn in Harbor City
+        EXT. BRICK'S PATIO - DAY
 
-        INT. CONTROL ROOM - PRE-DAWN #1#
+        A gorgeous day.  The sun is shining.  But BRICK BRADDOCK, retired police detective, is sitting quietly, contemplating -- something.
 
-        Rows of monitors glow in the dark. Rain needles the glass.
-        A lone desk lamp flickers like a pulse.
+        The SCREEN DOOR slides open and DICK STEEL, his former partner and fellow retiree, emerges with two cold beers.
 
-        MIRA
-        (quiet, focused)
-        Power up channel seven.
-        We only get one clean window.
+        STEEL
+        Beer's ready!
 
-        OWEN
-        Copy that.
+        BRICK
+        Are they cold?
 
-        > CUT TO:
+        STEEL
+        Does a bear crap in the woods?
 
-        EXT. ROOFTOP - CONTINUOUS #2#
+        Steel sits.  They laugh at the dumb joke.
 
-        Wind slams against a line of old satellite dishes.
-        KAI clips into the rig and looks down twelve stories.
+        STEEL
+        (beer raised)
+        To retirement.
 
-        KAI^
-        (into comms)
-        I have visual on the relay.
-        Give me twenty seconds.
+        BRICK
+        To retirement.
 
-        MIRA^
-        (V.O.)
-        You have ten.
-        Security just shifted.
+        They drink long and well from the beers.
 
-        ~Hold your breath, hold the line,
-        ~Wait for morning, steal the time.
+        And then there's a long beat.
+        Longer than is funny.
+        Long enough to be depressing.
 
-        [[Camera should stay handheld through this sequence.]]
+        The men look at each other.
 
-        >SMASH CUT TO:
+        STEEL
+        Screw retirement.
 
-        INT. STAIRWELL - MOMENTS LATER #3#
+        BRICK ^
+        Screw retirement.
 
-        Boots thunder down concrete steps.
-        Emergency lights paint everything red.
+        SMASH CUT TO:
 
-        CAPTAIN REYES
-        Lock every exit.
-        Nobody leaves this building.
+        INT. TRAILER HOME - DAY
 
-        !INT. THIS LINE LOOKS LIKE A HEADING BUT IS ACTION
-        .INT. SERVER VAULT - SAME MOMENT #4#
+        This is the home of THE BOY BAND, AKA DAN and JACK.  They too are drinking beer, and counting the take from their last smash-and-grab.  Money, drugs, and ridiculous props are strewn about the table.
 
-        A steel door yawns open.
-        Racks of humming hardware fill the room.
+                    JACK
+                (in Vietnamese, subtitled)
+            *Did you know Brick and Steel are retired?*
 
-        KAI
-        (under his breath)
-        There you are.
+                    DAN
+            Then let's retire them.
+            _Permanently_.
 
-        He slots in a tiny drive and watches progress climb.
-        42%. 63%. 88%.
+        Jack begins to argue vociferously in Vietnamese (?), But mercifully we...
 
-        ===
+                        CUT TO:
 
-        # Act 2
-        = The signal gets out
+        EXT. BRICK'S POOL - DAY
 
-        INT. CONTROL ROOM - LATER #5#
+        Steel, in the middle of a heated phone call:
 
-        OWEN
-        We got it.
-        All of it.
+        STEEL
+        They're coming out of the woodwork!
+        (pause)
+        No, everybody we've put away!
+        (pause)
+        Point Blank Sniper?
 
-        MIRA
-        Then send it everywhere.
+        .SNIPER SCOPE POV
 
-        > FADE OUT.
+        From what seems like only INCHES AWAY.  _Steel's face FILLS the *Leupold Mark 4* scope_.
 
-        /* Optional alt ending:
-        EXT. SHORELINE - SUNRISE
-        The team vanishes into the crowd.
-        */
+        STEEL
+        The man's a myth!
+
+        Steel turns and looks straight into the cross-hairs.
+
+        STEEL
+        (oh crap)
+        Hello...
+
+        CUT TO:
+
+        .OPENING TITLES
+
+        > BRICK BRADDOCK <
+        > & DICK STEEL IN <
+
+        > BRICK & STEEL <
+        > FULL RETIRED <
+
+        SMASH CUT TO:
+
+        EXT. WOODEN SHACK - DAY
+
+        COGNITO, the criminal mastermind, is SLAMMED against the wall.
+
+        COGNITO
+        Woah woah woah, Brick and Steel!
+
+        Sure enough, it's Brick and Steel, roughing up their favorite usual suspect.
+
+        COGNITO
+        What is it you want with me, DICK?
+
+        Steel SMACKS him.
+
+        STEEL
+        Who's coming after us?
+
+        COGNITO
+        Everyone's coming after you mate!  Scorpio, The Boy Band, Sparrow, Point Blank Sniper...
+
+        As he rattles off the long list, Brick and Steel share a look.  This is going to be BAD.
+
+        CUT TO:
+
+        INT. GARAGE - DAY
+
+        BRICK and STEEL get into Mom's PORSCHE, Steel at the wheel.  They pause for a beat, the gravity of the situation catching up with them.
+
+        BRICK
+        This is everybody we've ever put away.
+
+        STEEL
+        (starting the engine)
+        So much for retirement!
+
+        They speed off.  To destiny!
+
+        CUT TO:
+
+        EXT. PALATIAL MANSION - DAY
+
+        An EXTREMELY HANDSOME MAN drinks a beer.  Shirtless, unfortunately.
+
+        His minion approaches offscreen:
+
+        MINION
+        We found Brick and Steel!
+
+        HANDSOME MAN
+        I want them dead.  DEAD!
+
+        Beer flies.
+
+        > BURN TO PINK.
+
+        > THE END <
         """
 
     @available(macOS 26.0, iOS 26.0, tvOS 26.0, watchOS 26.0, *)
+    /// A color palette used by `FountainHighlightDemoView`.
+    ///
+    /// The theme maps `FountainHighlightKind` values to SwiftUI colors. It is
+    /// intended for the bundled demo view and can also serve as a small example
+    /// of how editor code may translate parser output into presentation.
     public struct FountainHighlightTheme {
+        /// The color for title-page keys.
         public var titlePageKey: Color
+
+        /// The color for title-page values.
         public var titlePageValue: Color
+
+        /// The color for scene headings.
         public var sceneHeading: Color
+
+        /// The color for action text.
         public var action: Color
+
+        /// The color for character cues.
         public var characterCue: Color
+
+        /// The color for dialogue.
         public var dialogue: Color
+
+        /// The color for parentheticals.
         public var parenthetical: Color
+
+        /// The color for transitions.
         public var transition: Color
+
+        /// The color for centered text.
         public var centered: Color
+
+        /// The color for lyrics.
         public var lyric: Color
+
+        /// The color for sections.
         public var section: Color
+
+        /// The color for synopses.
         public var synopsis: Color
+
+        /// The color for page breaks.
         public var pageBreak: Color
+
+        /// The color for notes.
         public var note: Color
+
+        /// The color for boneyard ranges.
         public var boneyard: Color
 
+        /// Creates a highlight theme with explicit colors for every highlight kind.
         public init(
             titlePageKey: Color,
             titlePageValue: Color,
@@ -147,6 +252,7 @@
             self.boneyard = boneyard
         }
 
+        /// The default demo palette.
         public static var standard: FountainHighlightTheme {
             .init(
                 titlePageKey: .indigo,
@@ -167,6 +273,7 @@
             )
         }
 
+        /// Returns the configured color for a highlight kind.
         public func color(for kind: FountainHighlightKind) -> Color {
             switch kind {
             case .titlePageKey: return titlePageKey
@@ -189,12 +296,18 @@
     }
 
     @available(macOS 26.0, iOS 26.0, tvOS 26.0, watchOS 26.0, *)
+    /// A small SwiftUI text-editing demo for SwiftFountain highlighting.
+    ///
+    /// This view is intentionally separate from the core `SwiftFountain` target.
+    /// Production editors will usually build their own text system integration
+    /// using `FountainParser`, `FountainHighlight`, and `FountainInlineStyle`.
     public struct FountainHighlightDemoView: View {
         @State private var attributedSource: AttributedString
         @State private var isApplyingHighlights = false
         private let parser = FountainParser()
         private let theme: FountainHighlightTheme
 
+        /// Creates the demo view with bundled sample Fountain text.
         public init(theme: FountainHighlightTheme = .standard) {
             self.theme = theme
             _attributedSource = State(
@@ -202,11 +315,13 @@
             )
         }
 
+        /// Creates the demo view with caller-provided Fountain source.
         public init(source: String, theme: FountainHighlightTheme = .standard) {
             self.theme = theme
             _attributedSource = State(initialValue: AttributedString(source))
         }
 
+        /// The editable highlighted text view.
         public var body: some View {
             TextEditor(text: $attributedSource)
                 .font(.system(.body, design: .monospaced))
@@ -258,6 +373,33 @@
                 attributed[range].foregroundColor = theme.color(
                     for: highlight.kind
                 )
+            }
+
+            for style in document.inlineStyles {
+                guard
+                    let range = attributedRange(
+                        in: attributed,
+                        source: document.source,
+                        utf16Range: style.range
+                    )
+                else {
+                    continue
+                }
+
+                switch style.kind {
+                case .italic:
+                    attributed[range].inlinePresentationIntent = .emphasized
+                case .bold:
+                    attributed[range].inlinePresentationIntent =
+                        .stronglyEmphasized
+                case .boldItalic:
+                    attributed[range].inlinePresentationIntent = [
+                        .emphasized,
+                        .stronglyEmphasized,
+                    ]
+                case .underline:
+                    attributed[range].underlineStyle = .single
+                }
             }
             return attributed
         }
